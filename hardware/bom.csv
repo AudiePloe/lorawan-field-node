@@ -1,0 +1,23 @@
+Group,Item,Listing to search or buy,Qty,Est unit price USD,Est line total USD,Link,Notes
+Added for this node,GY-NEO6MV2 GPS module (NEO-6M),YELUFT GY-NEO6MV2 with antenna,1,12.00,12.00,https://www.amazon.com/dp/B0F2DP1189,GPS fix; powered through Q1 only while taking a fix
+Added for this node,LM2596 buck converter,Seloky LM2596 DC-DC module,1,5.00,5.00,https://www.amazon.com/dp/B0DM9556NY,12V battery to 5.0V; set output before connecting
+Added for this node,PC817 opto-isolator,"Ximimark PC817C, 50 pcs",1,8.00,8.00,https://www.amazon.com/dp/B07L75XH51,Isolates the 24V float signal from the node
+Added for this node,1N4148 diode,"HiLetgo 1N4148, 100 pcs",1,6.00,6.00,https://www.amazon.com/dp/B00N1ZKU7E,Reverse protection on the opto LED
+Added for this node,5x20 mm fuse set,KO Fuse 5x20mm assortment,1,8.00,8.00,https://www.amazon.com/dp/B07CCKLFVC,Use the 1A fuse
+Added for this node,"Inline or panel fuse holder, 5x20 mm",Search: 5x20mm panel mount fuse holder,1,8.00,8.00,,Not on the earlier list; confirm the fuse set does not include one
+Added for this node,2-position screw terminal blocks,Search: 5.08mm 2-pin screw terminal block,3,1.00,3.00,,"TB1 battery in, TB2 24V from converter, TB3 float; about $6 for a pack"
+Added for this node,SMBJ18A TVS diode,"Search: SMBJ18A TVS diode, 10 pcs",1,6.00,6.00,,"D2, across the 12V input after the fuse"
+Added for this node,IRLML6402 P-channel MOSFET (SOT-23),"Search: IRLML6402 MOSFET, 10 pcs",1,8.00,8.00,https://www.amazon.com/dp/B0H96NRDY5,"Q1, GPS power switch"
+Added for this node,SOT-23 breakout adapter boards,"SOT-23 to DIP adapter, 20 pcs",1,7.00,7.00,https://www.amazon.com/dp/B0DMKZFLTL,Lets Q1 sit on the breadboard or proto board
+Core board,"TTGO LoRa32 V2.1 (T3 V1.6.1), 915 MHz",LILYGO LoRa32 915MHz OLED,1,20.00,20.00,https://www.amazon.com/dp/B09SHRWVNB,Confirm listing says 915MHz and V2.1 / T3 V1.6.1
+Core board,915 MHz SMA antenna,"915MHz 3dBi SMA antenna, 2-pack",1,3.00,3.00,https://www.amazon.com/dp/B0CTXKBMH9,Never power the board without an antenna
+Common parts,"Resistor kit, 1% metal film","1/4W 1% resistor kit, 1460 pcs",1,10.00,10.00,https://www.amazon.com/dp/B0FDQQS3NY,"Covers 100k (R1, R5), 22k, 6.8k and the 10k pull-up (R4)"
+Common parts,100 nF ceramic capacitors,"0.1uF (104) ceramic, 20 pcs",1,4.00,4.00,https://www.amazon.com/dp/B0893K3Q4F,Battery sense filter
+Common parts,Half-size breadboard,"Solderless breadboards 400-point, 3-pack",1,6.00,6.00,https://www.amazon.com/dp/B01EV640I6,Bench test before soldering
+Common parts,Prototype boards,"HiLetgo 5x7cm prototype PCB, 20 pcs",1,8.00,8.00,https://www.amazon.com/dp/B00FXHXT80,"Permanent build of divider, opto circuit and Q1"
+Common parts,IP65 enclosure with glands,Zulkit IP65 junction box 150x100x70mm,1,15.00,15.00,https://www.amazon.com/dp/B07RPNWD47,GPS and antennas mount outside the metal panel
+Common parts,Desiccant packs,"Silica gel packs 5g, 50 pcs",1,5.00,5.00,https://www.amazon.com/dp/B09NVPCHL2,
+Service,Data credits,"MeteoScientific console, 50,000 credits",1,5.00,5.00,,Rate $0.0001 per credit; replaces the Helium Console credits
+Service,Datacake free plan,Sign up at datacake.co,1,0.00,0.00,,Integration with MeteoScientific still to be confirmed
+,,,,Total (est),147.00,,
+"Prices are estimates. Prices and stock are unverified; check each listing before ordering. Float switch not listed (use the one already in the system). The node runs from the 12V battery, so no LiPo is needed.",,,,,,,

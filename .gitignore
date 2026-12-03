@@ -1,0 +1,19 @@
+# Device keys: never commit these
+secrets.h
+credentials.h
+!**/credentials.example.h
+!**/secrets.example.h
+
+# PlatformIO / build output
+.pio/
+.vscode/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
