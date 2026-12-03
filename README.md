@@ -20,7 +20,7 @@ The goal was to monitor existing remote systems without running new wires or pay
 | Sensor wiring, battery divider, float input | Working on the bench |
 | OTAA join and uplinks through Helium | Working (bench, SF10) |
 | Datacake decoder | Working, covered by a local test suite |
-| GPS on the node | Module gets a fix; data line to the board being debugged |
+| GPS on the node | Working on the bench |
 | Deep-sleep production firmware | Written, not yet run on hardware |
 | Field install, current draw measurement | Not done yet |
 
